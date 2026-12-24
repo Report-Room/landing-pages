@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lights Out Office Cleaning (sample page)</title>
+<meta name="description" content="We clean your office after your last person leaves. See your monthly price in ten seconds.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400;75..125,600;75..125,800&display=swap" rel="stylesheet">
+<style>
+:root{--night:#141a33;--deep:#0c1022;--lamp:#ffd873;--paper:#fff;--ink:#141a33;--soft:#535b78;--line:#dfe2ec;--mint:#0a7a55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:400 18px/1.55 Archivo,ui-sans-serif,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+.hero{background:var(--night);color:#fff;overflow:hidden}.hero .w{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end;min-height:640px}
+.copy{padding:28px 0 72px;align-self:stretch;display:flex;flex-direction:column}.logo{font-weight:800;font-stretch:115%;font-size:19px}
+h1{font-size:clamp(40px,6vw,74px);line-height:1;letter-spacing:-.03em;font-weight:800;font-stretch:88%;margin:auto 0 20px;padding-top:56px;text-wrap:balance}
+.lede{font-size:clamp(19px,2vw,22px);max-width:38ch;margin:0 0 28px;color:#d5daf0}
+.btn{display:inline-block;align-self:flex-start;background:var(--lamp);color:var(--deep);font-weight:600;font-size:18px;line-height:1;padding:18px 26px;border-radius:6px;text-decoration:none;border:0;font-family:inherit;cursor:pointer}.btn:hover{background:#ffe5a3}
+:focus-visible{outline:3px solid #6f8cff;outline-offset:3px}
+.tower{background:var(--deep);padding:26px 26px 0;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;align-self:end}.tower i{aspect-ratio:3/4;background:#1d2546}
+.tower i.on{background:var(--lamp)}
+@media(prefers-reduced-motion:no-preference){.tower i.off{animation:out 7s both}@keyframes out{0%{background:var(--lamp)}92%{background:var(--lamp)}100%{background:#1d2546}}}
+section{padding:80px 0}h2{font-size:clamp(30px,4vw,46px);line-height:1.06;letter-spacing:-.025em;font-weight:800;font-stretch:90%;margin:0 0 24px;max-width:18ch;text-wrap:balance}
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}.calc p{max-width:46ch;margin:0 0 16px;color:var(--soft)}
+.box{border:2px solid var(--ink);border-radius:6px;padding:28px}.box label{display:block;font-weight:600;margin:0 0 10px}.box output{font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;height:32px;accent-color:var(--ink);margin:0 0 22px}.seg{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 24px;border:0;padding:0}.seg legend{font-weight:600;padding:0;margin:0 0 10px}
+.seg label{margin:0;position:relative}.seg input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer;margin:0}.seg span{display:block;text-align:center;padding:13px 6px;border:2px solid var(--line);border-radius:6px;font-weight:600}.seg input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}.seg input:focus-visible+span{outline:3px solid #6f8cff;outline-offset:2px}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);padding-top:18px;gap:16px}.total b{font-size:46px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.fine{font-size:16px!important;margin:12px 0 0!important}
+.list{background:#eef0f8}.cols{display:grid;grid-template-columns:1fr 1fr;gap:48px}.cols h3{font-size:22px;margin:0 0 10px}.cols ul{list-style:none;padding:0;margin:0}.cols li{padding:12px 0;border-top:1px solid #cfd4e6}
+.promise{display:grid;grid-template-columns:auto 1fr;gap:48px;align-items:center}.promise strong{font-size:clamp(84px,13vw,168px);line-height:.85;letter-spacing:-.06em;font-stretch:80%;color:var(--mint)}.promise p{margin:0;max-width:50ch}
+.end{background:var(--night);color:#fff}.end p{color:#d5daf0;max-width:46ch;margin:0 0 26px}footer{padding:28px 0 40px;font-size:16px;color:var(--soft)}
+@media(max-width:800px){.hero .w,.calc,.cols,.promise{grid-template-columns:1fr;gap:32px}.hero .w{min-height:0}.copy{padding-bottom:12px}.tower{grid-template-columns:repeat(8,1fr);gap:8px;padding:18px 18px 0}.tower i:nth-child(n+17){display:none}section{padding:56px 0}.box{padding:20px}}
+</style></head><body>
+<div class="hero"><div class="w"><div class="copy"><span class="logo">Lights Out Office Cleaning</span>
+<h1>You lock up. We clean up. Nobody trips over a vacuum.</h1><p class="lede">We clean your office after your last person leaves, and we're gone before your first one gets in.</p><a class="btn" href="#price">See your monthly price</a></div>
+<div class="tower" id="tower" aria-hidden="true"></div></div></div>
+<main><section id="price"><div class="w calc"><div><h2>Your price, in ten seconds</h2><p>Most cleaning companies want a phone call, a walk-through and a week before they'll say a number.</p><p>Move the slider. That's your monthly price for a normal office. We'll still walk through before we start, and if it changes, we'll show you why before you sign.</p></div>
+<div class="box"><label for="ft">Office size: <output id="fto">3,000</output> sq ft</label><input type="range" id="ft" min="1000" max="12000" step="500" value="3000">
+<fieldset class="seg"><legend>Nights a week</legend><label><input type="radio" name="n" value="1"><span>1 night</span></label><label><input type="radio" name="n" value="3" checked><span>3 nights</span></label><label><input type="radio" name="n" value="5"><span>5 nights</span></label></fieldset>
+<div class="total"><span>Per month</span><b aria-live="polite" id="t"></b></div><p class="fine" id="per"></p></div></div></section>
+<section class="list"><div class="w"><h2>What gets done while you're home</h2><div class="cols"><div><h3>Every visit</h3><ul><li>Trash and recycling out, fresh liners in</li><li>Restrooms scrubbed and restocked</li><li>Kitchen counters, sink and microwave</li><li>Floors vacuumed and mopped</li></ul></div><div><h3>Once a month</h3><ul><li>Inside the fridge, after a warning note</li><li>Baseboards, vents and door frames</li><li>Glass doors and inside windows</li><li>The corner behind the copier</li></ul></div></div></div></section>
+<section><div class="w promise"><strong>24h</strong><div><h2>Missed something? We're back the next night.</h2><p>Send a photo by noon and we'll fix it that night, free. If we miss the same thing twice in a month, that month is half price.</p></div></div></section>
+<section class="end"><div class="w"><h2>Try one month. Walk away if you're not happy.</h2><p>No yearly contract. Tell us your size and nights, and we'll come by for a 15-minute walk-through.</p><a class="btn" href="#price">See your monthly price</a></div></section></main>
+<footer><div class="w">Sample page by Marc L., made with AI-assisted tools. The company, prices and promises are made up.</div></footer>
+<script>
+const T=document.getElementById('tower'),off=[0,2,3,6,8,9,11,12,15,17,18,20,21,23,24];for(let i=0;i<25;i++){const e=document.createElement('i');if(i===13)e.className='on';else if(off.includes(i)){e.className='off';e.style.animationDuration=(1.2+((i*7)%11)*.42)+'s'}T.append(e)}
+const f=document.getElementById('ft'),$=n=>'$'+n.toLocaleString('en-US');function calc(){const s=+f.value,n=+document.querySelector('[name=n]:checked').value;const visit=Math.round((35+s*.022)/5)*5,m=Math.round(visit*n*52/12/5)*5;document.getElementById('fto').textContent=s.toLocaleString('en-US');document.getElementById('t').textContent=$(m);document.getElementById('per').textContent=`About ${$(visit)} a visit, supplies included.`}
+f.addEventListener('input',calc);document.querySelectorAll('[name=n]').forEach(r=>r.addEventListener('change',calc));calc();
+</script></body></html>
